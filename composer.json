@@ -1,0 +1,27 @@
+{
+    "name": "your-vendor/pizza-app",
+    "description": "Pizza store app",
+    "type": "project",
+    "require": {
+        "your-vendor/pizza-library": "*@dev"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.4",
+        "squizlabs/php_codesniffer": "^3.13"
+    },
+    "autoload": {
+        "psr-4": {
+            "PizzaApp\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pizza-library"
+        }
+    ],
+    "scripts": {
+        "phpstan": "phpstan analyse",
+        "phpcs": "phpcs --standard=phpcs.xml"
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<ruleset name="PizzaApp">
+    <description>PSR-12 coding standard for pizza app</description>
+    <file>src</file>
+    <rule ref="PSR12"/>
+    <config name="report-width" value="80"/>
+</ruleset>
